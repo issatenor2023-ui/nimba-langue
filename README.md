@@ -1,7 +1,7 @@
 # NIMBA LANGUE — Langues de Guinée
 
 Application web installable (PWA) pour découvrir le pular, le malinké et le soussou.
-Version pilote 0.1 : parcours « Salutations et politesse », jeu de reconnaissance, révision par cartes, progression locale et fonctionnement hors ligne.
+Version pilote 0.2 : interface rouge, jaune et vert aux couleurs de la Guinée, parcours « Salutations et politesse », jeu de reconnaissance, révision par cartes, progression locale et fonctionnement hors ligne. Signature permanente « Idrissdev 2027 · Editbyidriss2027 » en pied de page.
 
 ## Ouvrir l'application
 
@@ -20,6 +20,6 @@ Version pilote 0.1 : parcours « Salutations et politesse », jeu de reconnaissa
 
 Cette version est un pilote fonctionnel. Les phrases doivent être relues et enregistrées par des locuteurs natifs avant diffusion élargie. Les variantes régionales et l'orthographe seront précisées avec les enseignants référents.
 
-IDRISSA DEV — Décembre 2026
+Idrissdev 2027 · Editbyidriss2027 — Décembre 2026
 
 Publication automatique par GitHub Pages.
