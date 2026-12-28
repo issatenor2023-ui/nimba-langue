@@ -3,7 +3,7 @@
   'use strict';
 
   var STORAGE_KEY = 'nimbaLangueV1';
-  var APP_VERSION = '0.2.0';
+  var APP_VERSION = '0.3.0';
 
   var LANGUAGES = {
     pular: {
@@ -601,7 +601,8 @@
   window.addEventListener('offline', updateOfflineChip);
 
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('./sw.js').then(function () {
+    navigator.serviceWorker.register('./sw.js', { updateViaCache: 'none' }).then(function (reg) {
+      if (reg && reg.update) reg.update();
       return navigator.serviceWorker.ready;
     }).then(function () {
       swReady = true;
