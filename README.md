@@ -22,4 +22,4 @@ Cette version est un pilote fonctionnel. Les phrases doivent être relues et enr
 
 IDRISSA DEV — Décembre 2026
 
-Publication automatique par GitHub Actions.
+Publication automatique par GitHub Pages.
