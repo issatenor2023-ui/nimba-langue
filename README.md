@@ -1,7 +1,7 @@
-# NIMBA LANGUE — Langues de Guinée
+# Khoui — Langues de Guinée
 
 Application web installable (PWA) pour découvrir le pular, le malinké, le soussou et le kpelle (guerzé, Guinée forestière).
-Version pilote 0.4 : interface rouge, jaune et vert aux couleurs de la Guinée, adaptée à la largeur de l’écran (téléphone, tablette, ordinateur). Les huit thèmes sont ouverts : salutations, famille, nombres, marché, transport, santé, repas, travail. Chaque thème comporte six expressions ou mots par langue, un jeu de reconnaissance, une révision par cartes, une progression locale et un fonctionnement hors ligne. Signature permanente « Idrissdev 2027 · Editbyidriss2027 » en pied de page. Mise à jour en ligne prioritaire pour éviter les anciennes versions en cache.
+Version pilote 0.4.1 (application renommée Khoui) : interface rouge, jaune et vert aux couleurs de la Guinée, adaptée à la largeur de l’écran (téléphone, tablette, ordinateur). Les huit thèmes sont ouverts : salutations, famille, nombres, marché, transport, santé, repas, travail. Chaque thème comporte six expressions ou mots par langue, un jeu de reconnaissance, une révision par cartes, une progression locale et un fonctionnement hors ligne. Signature permanente « Idrissdev 2027 · Editbyidriss2027 » en pied de page. Mise à jour en ligne prioritaire pour éviter les anciennes versions en cache.
 
 ## Ouvrir l'application
 
