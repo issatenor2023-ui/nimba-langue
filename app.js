@@ -1,9 +1,9 @@
-/* NIMBA LANGUE — logique de l'application (v0.4.0) */
+/* Khoui — logique de l'application (v0.4.1) */
 (function () {
   'use strict';
 
   var STORAGE_KEY = 'nimbaLangueV1';
-  var APP_VERSION = '0.4.0';
+  var APP_VERSION = '0.4.1';
   var CONTENT = window.NIMBA_CONTENT;
   var LANGUAGES = CONTENT.languages;
   var THEMES = CONTENT.themes;
@@ -99,7 +99,7 @@
   function topbar() {
     return '<header class="topbar">' +
       '<img class="logo" src="icon.svg" alt="">' +
-      '<div class="wordmark"><strong>NIMBA LANGUE</strong><span>Guinée</span></div>' +
+      '<div class="wordmark"><strong>Khoui</strong><span>Guinée</span></div>' +
       '<div class="topbar-actions">' +
       (deferredInstallPrompt ? '<button class="install-mini" data-action="install">Installer</button>' : '') +
       '<div class="offline-chip' + ((!swReady && !navigator.onLine) ? ' off' : '') + '" id="offlineChip"><span class="dot"></span>' + offlineText() + '</div>' +
@@ -126,9 +126,9 @@
     }).join('');
     return '<section class="onboarding">' +
       '<div class="brand-hero">' +
-        '<img src="icon.svg" alt="Logo NIMBA LANGUE">' +
+        '<img src="icon.svg" alt="Logo Khoui">' +
         '<p class="brand-kicker">Langues nationales de Guinée</p>' +
-        '<h1>NIMBA <span>LANGUE</span></h1>' +
+        '<h1>Khoui</h1>' +
         '<p>Apprends à saluer, comprendre et répondre en ' + languageListText() + '. Cinq minutes par jour, même sans réseau.</p>' +
       '</div><div><div class="onboarding-panel">' +
           '<h2>Choisis ta première langue</h2>' +
@@ -303,7 +303,7 @@
         '<p class="profile-note">Sur Android : Chrome → menu ⋮ → « Installer l’application » ou « Ajouter à l’écran d’accueil ».</p></div>' +
       '<div class="profile-card"><h3>Contenus</h3><p class="profile-note" style="margin-top:0">Les huit thèmes sont ouverts en mode pilote. Les expressions sont des propositions de travail ; elles doivent être relues par des locuteurs natifs, avec leurs variantes régionales, avant une diffusion élargie. Les formes kpelle (guerzé) sont particulièrement à confirmer en Guinée forestière. Les voix natives ne sont pas encore enregistrées.</p>' +
         '<button class="danger-link" data-action="reset-progress">Réinitialiser ma progression</button></div>' +
-      '<p class="pilot-note">NIMBA LANGUE • Décembre 2026</p></div>';
+      '<p class="pilot-note">Khoui • Décembre 2026</p></div>';
   }
   function render() {
     if (!state.onboarded) { app.innerHTML = renderOnboarding(); return; }
@@ -357,7 +357,7 @@
   });
 
   window.addEventListener('beforeinstallprompt', function (event) { event.preventDefault(); deferredInstallPrompt = event; render(); });
-  window.addEventListener('appinstalled', function () { deferredInstallPrompt = null; toast('NIMBA LANGUE est installée sur cet appareil.'); render(); });
+  window.addEventListener('appinstalled', function () { deferredInstallPrompt = null; toast('Khoui est installée sur cet appareil.'); render(); });
   window.addEventListener('online', updateOfflineChip);
   window.addEventListener('offline', updateOfflineChip);
   if ('serviceWorker' in navigator) {
