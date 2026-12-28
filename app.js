@@ -3,11 +3,11 @@
   'use strict';
 
   var STORAGE_KEY = 'nimbaLangueV1';
-  var APP_VERSION = '0.1.1';
+  var APP_VERSION = '0.2.0';
 
   var LANGUAGES = {
     pular: {
-      name: 'Pular', short: 'Pular', region: 'Fouta-Djalon', initial: 'P', color: '#D97706', soft: '#FEF3C7',
+      name: 'Pular', short: 'Pular', region: 'Fouta-Djalon', initial: 'P', color: '#B30F24', soft: '#FFE2E6',
       phrases: [
         { fr: 'Bonjour (le matin)', local: 'Jam waali', note: 'On souhaite que la nuit ait été paisible. La réponse courante est « Jam tan ».' },
         { fr: 'Bonsoir', local: 'Jam hiiri', note: 'Salutation du soir ; on prend ensuite des nouvelles de la personne.' },
@@ -18,7 +18,7 @@
       ]
     },
     malinke: {
-      name: 'Malinké', short: 'Malinké', region: 'Haute-Guinée', initial: 'M', color: '#16A34A', soft: '#DCFCE7',
+      name: 'Malinké', short: 'Malinké', region: 'Haute-Guinée', initial: 'M', color: '#966300', soft: '#FFF1BF',
       phrases: [
         { fr: 'Bonjour (le matin)', local: 'I ni sɔgɔma', note: 'Salutation du matin, à une personne. Les formes varient selon la région.' },
         { fr: 'Bonsoir', local: 'I ni wula', note: 'Salutation de fin de journée.' },
@@ -29,7 +29,7 @@
       ]
     },
     soussou: {
-      name: 'Soussou', short: 'Soussou', region: 'Conakry & côte', initial: 'S', color: '#0E7490', soft: '#CFFAFE',
+      name: 'Soussou', short: 'Soussou', region: 'Conakry & côte', initial: 'S', color: '#00734F', soft: '#DDF5E8',
       phrases: [
         { fr: 'Bonjour (le matin)', local: 'I kéna', note: 'Aussi écrit « I kena ». À un groupe, on dit parfois « Wo kéna ».' },
         { fr: 'Bonsoir', local: 'I nou maré', note: 'Salutation du soir.' },
