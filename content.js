@@ -1,5 +1,5 @@
 window.NIMBA_CONTENT = {
-  "version": "0.4.2",
+  "version": "0.4.3",
   "themes": [
     {
       "id": "salutations",
@@ -162,7 +162,8 @@ window.NIMBA_CONTENT = {
         "marche": [
           {
             "fr": "Combien ça coûte ?",
-            "local": "Hol no feewi?"
+            "local": "Ko jelu ɗun jarata?",
+            "note": "Littéralement : « Combien cela coûte-t-il ? ». On peut aussi demander « Hol no njobdi? »."
           },
           {
             "fr": "C’est trop cher.",
