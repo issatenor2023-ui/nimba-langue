@@ -1,5 +1,5 @@
 window.NIMBA_CONTENT = {
-  "version": "0.4.1",
+  "version": "0.4.2",
   "themes": [
     {
       "id": "salutations",
@@ -68,8 +68,8 @@ window.NIMBA_CONTENT = {
   ],
   "languages": {
     "pular": {
-      "name": "Pular",
-      "short": "Pular",
+      "name": "Poular de la Guinée",
+      "short": "Poular",
       "region": "Fouta-Djalon",
       "initial": "P",
       "color": "#B30F24",
@@ -291,8 +291,8 @@ window.NIMBA_CONTENT = {
         ]
       },
       "tips": {
-        "famille": "Formes de parenté à faire relire par un locuteur pular ; les variantes régionales sont nombreuses.",
-        "nombres": "Nombres de base en pular ; l’écriture varie selon les écoles.",
+        "famille": "Formes de parenté à faire relire par un locuteur poular ; les variantes régionales sont nombreuses.",
+        "nombres": "Nombres de base en poular ; l’écriture varie selon les écoles.",
         "marche": "Formules de marché à adapter au dialecte local.",
         "transport": "Vocabulaire de déplacement ; les termes modernes sont souvent empruntés en ville.",
         "sante": "Pour exprimer une gêne simple ; demander de l’aide en cas d’urgence.",
