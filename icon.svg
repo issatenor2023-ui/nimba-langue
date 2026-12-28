@@ -14,5 +14,5 @@
 <rect x="98" y="100" width="316" height="250" rx="74" fill="#FFFDF6" filter="url(#shadow)"/>
 <path d="M168 328 L154 414 L246 346 Z" fill="#FFFDF6"/>
 <circle cx="180" cy="166" r="13" fill="#CE1126"/><circle cx="256" cy="166" r="13" fill="#E6A700"/><circle cx="332" cy="166" r="13" fill="#009460"/>
-<text x="256" y="302" text-anchor="middle" font-family="DejaVu Sans" font-weight="bold" font-size="142" fill="#063F30">N</text>
+<text x="256" y="302" text-anchor="middle" font-family="DejaVu Sans" font-weight="bold" font-size="142" fill="#063F30">K</text>
 </svg>
