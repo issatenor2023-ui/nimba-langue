@@ -1,9 +1,9 @@
-/* Khoui — logique de l'application (v0.4.2) */
+/* Khoui — logique de l'application (v0.4.3) */
 (function () {
   'use strict';
 
   var STORAGE_KEY = 'nimbaLangueV1';
-  var APP_VERSION = '0.4.2';
+  var APP_VERSION = '0.4.3';
   var CONTENT = window.NIMBA_CONTENT;
   var LANGUAGES = CONTENT.languages;
   var THEMES = CONTENT.themes;
