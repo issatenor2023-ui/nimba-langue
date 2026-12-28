@@ -1,9 +1,9 @@
-/* Khoui — logique de l'application (v0.4.1) */
+/* Khoui — logique de l'application (v0.4.2) */
 (function () {
   'use strict';
 
   var STORAGE_KEY = 'nimbaLangueV1';
-  var APP_VERSION = '0.4.1';
+  var APP_VERSION = '0.4.2';
   var CONTENT = window.NIMBA_CONTENT;
   var LANGUAGES = CONTENT.languages;
   var THEMES = CONTENT.themes;
@@ -112,8 +112,9 @@
     return '<nav class="bottom-nav" aria-label="Navigation principale">' + item('home', '🏠', 'Accueil') + item('review', '🎴', 'Réviser') + item('profile', '👤', 'Moi') + '</nav>';
   }
 
+  function sentenceName(l) { var n = l.name; return n.charAt(0).toLowerCase() + n.slice(1); }
   function languageListText() {
-    var names = LANG_KEYS.map(function (k) { return LANGUAGES[k].name.toLowerCase(); });
+    var names = LANG_KEYS.map(function (k) { return sentenceName(LANGUAGES[k]); });
     return names.slice(0, -1).join(', ') + ' et ' + names[names.length - 1];
   }
   function renderOnboarding() {
@@ -230,7 +231,7 @@
         '<span class="lang-tag" style="background:' + l.soft + ';color:' + l.color + '">' + l.name + '</span></div>' +
       '<div class="progress-track"><div class="progress-fill" style="width:' + pct + '%"></div></div>' +
       '<p class="quiz-question">Choisis la traduction</p>' +
-      '<h2 class="quiz-prompt">« ' + q.phrase.fr + ' »<span class="quote">Comment le dire en ' + l.name.toLowerCase() + ' ?</span></h2>' +
+      '<h2 class="quiz-prompt">« ' + q.phrase.fr + ' »<span class="quote">Comment le dire en ' + sentenceName(l) + ' ?</span></h2>' +
       '<div class="options">' + options + '</div>' + feedback + '</div>';
   }
   function finishQuiz() {
@@ -255,7 +256,7 @@
     } else actions += '<button class="primary-button full" data-action="retry-quiz">Réessayer le jeu →</button><button class="secondary-button" data-action="review-lesson">Revoir les expressions</button>';
     return '<div class="screen"><div class="result-wrap">' + badge +
       '<h2>' + (r.passed ? (r.first ? 'Leçon terminée !' : 'Toujours au top !') : 'Presque !') + '</h2>' +
-      '<p>' + (r.passed ? 'Tu connais maintenant les bases de « ' + theme.title.toLowerCase() + ' » en ' + l.name.toLowerCase() + '.' : 'Il faut 3 bonnes réponses sur 4 pour valider la leçon.') + '</p>' +
+      '<p>' + (r.passed ? 'Tu connais maintenant les bases de « ' + theme.title.toLowerCase() + ' » en ' + sentenceName(l) + '.' : 'Il faut 3 bonnes réponses sur 4 pour valider la leçon.') + '</p>' +
       '<div class="result-card"><div class="result-stat"><strong>' + r.score + ' / ' + r.total + '</strong><span>Bonnes réponses</span></div>' +
         '<div class="result-stat"><strong>' + (r.gained ? '+' + r.gained : '0') + '</strong><span>Points XP</span></div>' +
         '<div class="result-stat"><strong>' + p.streak + ' j</strong><span>Série</span></div></div>' +
@@ -276,7 +277,7 @@
     var l = currentLang(); var deck = completedPhrases();
     if (!deck.length) {
       return '<div class="screen"><div class="profile-head"><h2>Réviser</h2><p>Les cartes apparaissent après ta première leçon.</p></div>' +
-        '<div class="empty-state"><div class="big-emoji">🎴</div><h3>Rien à réviser pour le moment</h3><p>Termine une première leçon en ' + l.name.toLowerCase() + ' pour débloquer tes cartes mémo.</p><button class="primary-button" data-action="start-lesson" data-theme="salutations">Ouvrir la leçon 1 →</button></div></div>';
+        '<div class="empty-state"><div class="big-emoji">🎴</div><h3>Rien à réviser pour le moment</h3><p>Termine une première leçon en ' + sentenceName(l) + ' pour débloquer tes cartes mémo.</p><button class="primary-button" data-action="start-lesson" data-theme="salutations">Ouvrir la leçon 1 →</button></div></div>';
     }
     var idx = reviewState.index % deck.length; var item = deck[idx]; var theme = themeById(item.themeId) || THEMES[0];
     return '<div class="screen"><div class="profile-head"><h2>Réviser</h2><p>Carte ' + (idx + 1) + ' sur ' + deck.length + ' • ' + l.name + '</p></div>' +
