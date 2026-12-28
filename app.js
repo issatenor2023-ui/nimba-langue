@@ -3,7 +3,7 @@
   'use strict';
 
   var STORAGE_KEY = 'nimbaLangueV1';
-  var APP_VERSION = '0.1.0';
+  var APP_VERSION = '0.1.1';
 
   var LANGUAGES = {
     pular: {
@@ -209,7 +209,7 @@
           '<button class="primary-button full" data-action="finish-onboarding">Commencer avec ' + LANGUAGES[chosenLang].name + '</button>' +
           '<p class="onboarding-note">Aucun compte. La progression reste sur cet appareil.</p>' +
         '</div>' +
-        '<p class="onboarding-foot">Version pilote 0.1 • IDRISSA DEV</p>' +
+        '<p class="onboarding-foot">Version pilote ' + APP_VERSION + '</p>' +
       '</div>' +
     '</section>';
   }
@@ -480,7 +480,7 @@
         '<p class="profile-note" style="margin-top:0">Les expressions proposées sont des formules courantes de travail. Elles doivent être relues par des locuteurs natifs, avec leurs variantes régionales, avant une diffusion élargie. Les voix natives ne sont pas encore enregistrées dans ce pilote.</p>' +
         '<button class="danger-link" data-action="reset-progress">Réinitialiser ma progression</button>' +
       '</div>' +
-      '<p class="pilot-note">NIMBA LANGUE • IDRISSA DEV • Décembre 2026</p>' +
+      '<p class="pilot-note">NIMBA LANGUE • Décembre 2026</p>' +
     '</div>';
   }
 
