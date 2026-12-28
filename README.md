@@ -21,3 +21,5 @@ Version pilote 0.1 : parcours « Salutations et politesse », jeu de reconnaissa
 Cette version est un pilote fonctionnel. Les phrases doivent être relues et enregistrées par des locuteurs natifs avant diffusion élargie. Les variantes régionales et l'orthographe seront précisées avec les enseignants référents.
 
 IDRISSA DEV — Décembre 2026
+
+Publication automatique par GitHub Actions.
