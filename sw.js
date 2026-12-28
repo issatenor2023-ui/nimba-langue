@@ -1,4 +1,4 @@
-const CACHE = 'khoui-v1.0.5';
+const CACHE = 'khoui-v1.0.6';
 const ASSETS = ['./','./index.html','./styles.css','./content.js','./app.js','./manifest.webmanifest','./icon.svg','./icon-192.png','./icon-512.png'];
 
 self.addEventListener('install', event => {
